@@ -1,0 +1,7 @@
+bioticlabor.com {
+    reverse_proxy web:80
+}
+
+www.bioticlabor.com {
+    redir https://bioticlabor.com{uri} permanent
+}
